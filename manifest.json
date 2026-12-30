@@ -1,0 +1,18 @@
+{
+  "name": "落紫槿 · 2027 星穹机甲年度规划",
+  "short_name": "2027规划",
+  "description": "个性化机甲星穹风格 2027 年度人生与学习规划看板，支持离线使用与 JSON 备份导入导出。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060916",
+  "theme_color": "#0b1227",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
