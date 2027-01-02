@@ -1317,180 +1317,6 @@
     .form-row { grid-template-columns: 1fr; }
     .bar-chart { gap: 3px; }
   }
-  /* ================= 落紫槿 OS 舱 ================= */
-  .os-dock {
-    position: relative;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 16px 22px;
-    padding: 22px;
-    overflow: hidden;
-  }
-  .os-dock-glow {
-    position: absolute;
-    right: -90px;
-    top: -150px;
-    width: 380px;
-    height: 380px;
-    background: radial-gradient(circle, rgba(244, 178, 198, 0.30) 0%, rgba(143, 111, 224, 0.20) 42%, transparent 70%);
-    pointer-events: none;
-  }
-  .os-dock-main {
-    position: relative;
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    flex: 1 1 420px;
-    min-width: 0;
-  }
-  .os-dock-emblem {
-    width: 78px;
-    height: 78px;
-    flex-shrink: 0;
-    border-radius: 22px;
-    display: grid;
-    place-items: center;
-    background: radial-gradient(circle at 30% 20%, rgba(244, 178, 198, 0.26), rgba(143, 111, 224, 0.16) 55%, rgba(10, 15, 35, 0.62));
-    border: 1px solid var(--border-strong);
-    box-shadow: 0 10px 30px rgba(120, 80, 220, 0.28), inset 0 0 22px rgba(244, 178, 198, 0.12);
-  }
-  .os-dock-emblem svg { width: 54px; height: 54px; display: block; }
-  .os-dock-info { min-width: 0; }
-  .os-dock-kicker {
-    font-family: var(--font-mono);
-    font-size: 10.5px;
-    letter-spacing: 2px;
-    color: var(--accent-2);
-    text-transform: uppercase;
-  }
-  .os-dock-title {
-    margin: 4px 0 6px;
-    font-family: var(--font-display);
-    font-size: 26px;
-    letter-spacing: 1px;
-    display: flex;
-    align-items: baseline;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-  .os-dock-ver {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 1px;
-    padding: 2px 8px;
-    border-radius: 99px;
-    color: var(--accent-3);
-    background: var(--gold-soft);
-    border: 1px solid rgba(242, 210, 155, 0.32);
-  }
-  .os-dock-desc {
-    margin: 0;
-    font-size: 13px;
-    line-height: 1.7;
-    color: var(--text-sub);
-    max-width: 640px;
-  }
-  .os-dock-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-  .os-dock-tag {
-    font-size: 11.5px;
-    padding: 2px 9px;
-    border-radius: 99px;
-    border: 1px solid var(--border);
-    background: var(--surface-soft);
-    color: var(--text-sub);
-  }
-  .os-dock-actions {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    flex: 0 0 auto;
-    min-width: 216px;
-  }
-  .os-launch-btn {
-    padding: 11px 18px;
-    font-size: 14px;
-    font-weight: 600;
-  }
-  .os-dock-hint {
-    position: relative;
-    flex: 1 1 100%;
-    margin: 0;
-    font-size: 12px;
-    line-height: 1.6;
-    color: var(--text-muted);
-  }
-  .os-dock-hint b { color: var(--accent-2); font-weight: 600; }
-  .os-dock-hint.pulse { animation: osHintPulse 1s ease; }
-  @keyframes osHintPulse {
-    0% { color: var(--accent-2); }
-    100% { color: var(--text-muted); }
-  }
-  .os-terminal { padding-bottom: 16px; }
-  .os-term-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .os-frame-shell {
-    position: relative;
-    height: min(72vh, 820px);
-    min-height: 460px;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--border-strong);
-    background: #0a0e22;
-    overflow: hidden;
-    box-shadow: inset 0 0 0 1px rgba(103, 212, 255, 0.08), 0 16px 40px rgba(2, 6, 20, 0.45);
-  }
-  .os-frame-shell:fullscreen {
-    height: 100vh;
-    min-height: 0;
-    border-radius: 0;
-    border: 0;
-  }
-  .os-frame { display: block; width: 100%; height: 100%; border: 0; background: #100c16; }
-  .os-frame-cover {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: radial-gradient(circle at 50% 40%, rgba(124, 92, 255, 0.20), transparent 60%), #080b1c;
-    transition: opacity 0.35s ease;
-  }
-  .os-frame-cover.hidden { opacity: 0; pointer-events: none; }
-  .os-frame-cover-inner {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    padding: 20px;
-    text-align: center;
-    color: var(--text-sub);
-    font-size: 13px;
-  }
-  .os-spinner {
-    width: 30px;
-    height: 30px;
-    border-radius: 50%;
-    border: 2px solid rgba(167, 139, 250, 0.25);
-    border-top-color: var(--accent-2);
-    animation: osSpin 0.9s linear infinite;
-  }
-  .os-spinner.off { animation: none; opacity: 0.35; }
-  @keyframes osSpin { to { transform: rotate(360deg); } }
-  .os-frame-tip {
-    font-size: 11.5px;
-    color: var(--text-muted);
-    max-width: 340px;
-    line-height: 1.6;
-  }
-  @media (max-width: 760px) {
-    .os-dock { padding: 18px; }
-    .os-dock-emblem { width: 64px; height: 64px; border-radius: 18px; }
-    .os-dock-emblem svg { width: 44px; height: 44px; }
-    .os-dock-title { font-size: 22px; }
-    .os-dock-actions { width: 100%; }
-    .os-frame-shell { height: 68vh; min-height: 400px; }
-  }
-
   @media print {
     .sidebar, .mobile-topbar, .mobile-bottom-nav, .theme-switch, .btn, .item-actions { display: none !important; }
     .app-shell { display: block; padding: 0; }
@@ -1572,8 +1398,6 @@
     <section class="view-panel" id="view-year"></section>
     <!-- ========== 10. VISION ========== -->
     <section class="view-panel" id="view-vision"></section>
-    <!-- ========== 11. LUOZIJIN OS ========== -->
-    <section class="view-panel" id="view-os"></section>
   </main>
 </div>
 
@@ -1907,8 +1731,7 @@
     { id: 'reset', label: '校准', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>' },
     { id: 'calendar', label: '日历', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>' },
     { id: 'year', label: '年度', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>' },
-    { id: 'vision', label: '愿景', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"/></svg>' },
-    { id: 'os', label: '落紫槿OS', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="2.2"/><path d="M12 9.8c-1-1.4-1-3.1 0-4.6 1 1.5 1 3.2 0 4.6ZM12 14.2c-1 1.4-1 3.1 0 4.6 1-1.5 1-3.2 0-4.6ZM9.8 12c-1.4-1-3.1-1-4.6 0 1.5 1 3.2 1 4.6 0ZM14.2 12c1.4-1 3.1-1 4.6 0-1.5 1-3.2 1-4.6 0Z"/></svg>' }
+    { id: 'vision', label: '愿景', icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"/></svg>' }
   ];
 
   function renderNav() {
@@ -1962,7 +1785,6 @@
       case 'calendar': renderCalendar(); break;
       case 'year': renderYear(); break;
       case 'vision': renderVision(); break;
-      case 'os': renderOS(); break;
     }
   }
 
@@ -3220,156 +3042,6 @@
     `;
   }
 
-  /* ================= 落紫槿 OS 舱 ================= */
-  const OS_ONLINE_URL = 'https://luozijin-os.app.workbuddy.host/?sharecode=SOHU72PA5B';
-  const OS_PROTOCOL_URL = 'luozijinos://open';
-  let osEmbedTimer = null;
-
-  function osPetalMark() {
-    return `<svg viewBox="0 0 48 48" aria-hidden="true">
-      <defs>
-        <linearGradient id="osPetalGrad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#f4b2c6"/><stop offset="55%" stop-color="#d97fa6"/><stop offset="100%" stop-color="#8f6fe0"/>
-        </linearGradient>
-      </defs>
-      <g transform="translate(24 24)">
-        <ellipse rx="7.4" ry="15.5" cy="-8.5" fill="url(#osPetalGrad)" opacity=".92" transform="rotate(0)"/>
-        <ellipse rx="7.4" ry="15.5" cy="-8.5" fill="url(#osPetalGrad)" opacity=".86" transform="rotate(72)"/>
-        <ellipse rx="7.4" ry="15.5" cy="-8.5" fill="url(#osPetalGrad)" opacity=".8" transform="rotate(144)"/>
-        <ellipse rx="7.4" ry="15.5" cy="-8.5" fill="url(#osPetalGrad)" opacity=".76" transform="rotate(216)"/>
-        <ellipse rx="7.4" ry="15.5" cy="-8.5" fill="url(#osPetalGrad)" opacity=".7" transform="rotate(288)"/>
-        <circle r="3.1" fill="#f3d6a2"/>
-        <circle r="1.35" fill="#7a4a64" opacity=".65"/>
-      </g>
-    </svg>`;
-  }
-
-  function armOSCoverTimeout() {
-    clearTimeout(osEmbedTimer);
-    osEmbedTimer = setTimeout(() => {
-      const cover = document.getElementById('osFrameCover');
-      if (!cover || cover.classList.contains('hidden')) return;
-      const sp = document.getElementById('osCoverSpinner');
-      const tx = document.getElementById('osCoverText');
-      const rt = document.getElementById('osCoverRetry');
-      if (sp) sp.classList.add('off');
-      if (tx) tx.textContent = '在线版暂时没有响应（可能处于离线状态）';
-      if (rt) rt.style.display = '';
-    }, 9000);
-  }
-
-  function renderOS() {
-    const panel = document.getElementById('view-os');
-    if (!panel) return;
-    panel.innerHTML = `
-      <section class="card hud-corners os-dock">
-        <div class="os-dock-glow"></div>
-        <div class="os-dock-main">
-          <div class="os-dock-emblem">${osPetalMark()}</div>
-          <div class="os-dock-info">
-            <div class="os-dock-kicker">LUOZIJIN · PERSONAL OPERATING SYSTEM</div>
-            <h2 class="os-dock-title">落紫槿 OS <span class="os-dock-ver">v1.2</span></h2>
-            <p class="os-dock-desc">把 2027 年度规划落进每一天的操作系统：今日记录、OS 对话、健康数据、周复盘、提示词库、档案与记录。桌面版可直接读写本机 Obsidian 仓库与小米运动健康数据。</p>
-            <div class="os-dock-tags">
-              <span class="os-dock-tag">今日</span>
-              <span class="os-dock-tag">OS 对话</span>
-              <span class="os-dock-tag">健康数据</span>
-              <span class="os-dock-tag">周复盘</span>
-              <span class="os-dock-tag">提示词库</span>
-              <span class="os-dock-tag">档案与记录</span>
-              <span class="os-dock-tag">设置</span>
-            </div>
-          </div>
-        </div>
-        <div class="os-dock-actions">
-          <button class="btn btn-primary os-launch-btn" onclick="launchDesktopOS()">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            启动桌面版 OS
-          </button>
-          <a class="btn" href="${OS_ONLINE_URL}" target="_blank" rel="noopener">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 5h6v6M19 5l-8 8M11 6H6.5A1.5 1.5 0 0 0 5 7.5v10A1.5 1.5 0 0 0 6.5 19h10a1.5 1.5 0 0 0 1.5-1.5V13"/></svg>
-            新窗口打开在线版
-          </a>
-        </div>
-        <p class="os-dock-hint" id="osLaunchHint">点击 <b>启动桌面版 OS</b> 会唤起本机的「落紫槿OS.exe」；首次浏览器会询问是否允许打开，勾选「始终允许」后即可一键直达。桌面版数据保存在本机，与网页版互不相通。</p>
-      </section>
-
-      <section class="card os-terminal">
-        <div class="card-header">
-          <h3 class="card-title"><span class="dot"></span>OS 内嵌舱 <span class="card-sub">· 在线版界面</span></h3>
-          <div class="os-term-tools">
-            <button class="btn btn-sm" onclick="reloadOSEmbed()">刷新</button>
-            <button class="btn btn-sm" onclick="toggleOSFullscreen()">全屏</button>
-            <a class="btn btn-sm" href="${OS_ONLINE_URL}" target="_blank" rel="noopener">独立窗口</a>
-          </div>
-        </div>
-        <div class="os-frame-shell" id="osFrameShell">
-          <iframe id="osEmbedFrame" class="os-frame" title="落紫槿 OS 在线版" src="${OS_ONLINE_URL}" allow="clipboard-write; fullscreen" referrerpolicy="no-referrer"></iframe>
-          <div class="os-frame-cover" id="osFrameCover">
-            <div class="os-frame-cover-inner">
-              <div class="os-spinner" id="osCoverSpinner"></div>
-              <div id="osCoverText">正在接入 落紫槿 OS…</div>
-              <div class="os-frame-tip" id="osCoverTip">在线版界面需要联网；如果当前离线，请直接启动桌面版。</div>
-              <button class="btn btn-sm" id="osCoverRetry" style="display:none" onclick="reloadOSEmbed()">重试</button>
-            </div>
-          </div>
-        </div>
-      </section>
-    `;
-    const frame = document.getElementById('osEmbedFrame');
-    const cover = document.getElementById('osFrameCover');
-    if (frame && cover) {
-      frame.addEventListener('load', () => {
-        clearTimeout(osEmbedTimer);
-        cover.classList.add('hidden');
-      });
-      armOSCoverTimeout();
-    }
-  }
-
-  window.reloadOSEmbed = function () {
-    const frame = document.getElementById('osEmbedFrame');
-    const cover = document.getElementById('osFrameCover');
-    if (!frame) return;
-    if (cover) {
-      cover.classList.remove('hidden');
-      const sp = document.getElementById('osCoverSpinner');
-      const tx = document.getElementById('osCoverText');
-      const rt = document.getElementById('osCoverRetry');
-      if (sp) sp.classList.remove('off');
-      if (tx) tx.textContent = '正在重新接入 落紫槿 OS…';
-      if (rt) rt.style.display = 'none';
-    }
-    frame.src = `${OS_ONLINE_URL}&_t=${Date.now()}`;
-    armOSCoverTimeout();
-  };
-
-  window.toggleOSFullscreen = function () {
-    const shell = document.getElementById('osFrameShell');
-    if (!shell) return;
-    if (document.fullscreenElement) { document.exitFullscreen(); return; }
-    if (shell.requestFullscreen) shell.requestFullscreen().catch(() => {});
-  };
-
-  window.launchDesktopOS = function () {
-    const hint = document.getElementById('osLaunchHint');
-    if (hint) {
-      hint.classList.remove('pulse');
-      void hint.offsetWidth;
-      hint.classList.add('pulse');
-    }
-    try {
-      const a = document.createElement('a');
-      a.href = OS_PROTOCOL_URL;
-      a.style.display = 'none';
-      document.body.appendChild(a);
-      a.click();
-      setTimeout(() => a.remove(), 0);
-    } catch (e) {
-      window.location.href = OS_PROTOCOL_URL;
-    }
-  };
-
   /* ================= MODALS ================= */
   function openModal(title, html) {
     document.getElementById('modalTitle').textContent = title;
@@ -4276,12 +3948,7 @@
   applyTheme();
   updateSaveStatus();
   renderNav();
-  const bootTab = (location.hash || '').replace('#', '');
-  if (bootTab && bootTab !== 'today' && NAV_ITEMS.some(i => i.id === bootTab)) {
-    switchTab(bootTab);
-  } else {
-    renderToday();
-  }
+  renderToday();
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
